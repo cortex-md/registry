@@ -1,8 +1,8 @@
 {
-	"generatedAt": "2026-12-19T11:39:06.512Z",
+	"generatedAt": "2026-12-19T12:43:58.481Z",
 	"plugins": {
 		"smart-typography": {
-			"downloads": 65,
+			"downloads": 66,
 			"stars": 0,
 			"votes": 0,
 			"latest": "0.1.0",
@@ -22,7 +22,7 @@
 	},
 	"themes": {
 		"gruvbox": {
-			"downloads": 566,
+			"downloads": 569,
 			"stars": 0,
 			"votes": 1,
 			"latest": "1.1.0",
