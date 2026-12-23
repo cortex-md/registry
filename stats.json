@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-23T08:28:30.501Z",
+	"generatedAt": "2026-12-23T11:21:22.265Z",
 	"plugins": {
 		"smart-typography": {
 			"downloads": 69,
@@ -15,7 +15,7 @@
 			"audit": {
 				"status": "pass",
 				"checkedTag": "v0.1.0",
-				"checkedAt": "2026-12-22T11:20:11.839Z",
+				"checkedAt": "2026-12-23T11:21:21.351Z",
 				"issues": []
 			}
 		}
@@ -35,7 +35,7 @@
 			"audit": {
 				"status": "pass",
 				"checkedTag": "v1.1.0",
-				"checkedAt": "2026-12-22T11:20:12.605Z",
+				"checkedAt": "2026-12-23T11:21:22.265Z",
 				"issues": []
 			}
 		}
